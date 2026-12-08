@@ -1,0 +1,8 @@
+{
+  "name": "DevCore Technologies",
+  "description": "Premium 3D animated technology agency specializing in high-performance digital solutions across Web, Mobile, and AI landscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
